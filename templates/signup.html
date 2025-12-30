@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="auth-container">
+    <div class="auth-card">
+        <div class="auth-logo-container">
+            <img src="{{ url_for('static', filename='logo.png') }}" alt="Ultroa" class="auth-logo">
+        </div>
+        <h2 class="auth-title">Create Account</h2>
+        <form method="POST">
+            <div class="form-group">
+                <input type="text" name="username" class="form-input" placeholder="Username" required>
+            </div>
+            <div class="form-group">
+                <input type="password" name="password" class="form-input" placeholder="Password" required>
+            </div>
+            <button type="submit" class="btn">Sign Up</button>
+            <div class="forgot-links">
+                <a href="#">Forgot Password?</a>
+                <span class="separator">•</span>
+                <a href="#">Forgot Username?</a>
+            </div>
+        </form>
+        <div class="auth-link">
+            Already have an account? <a href="{{ url_for('login') }}">Login</a>
+        </div>
+    </div>
+</div>
+{% endblock %}

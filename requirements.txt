@@ -1,0 +1,7 @@
+flask
+flask-sqlalchemy
+flask-login
+langchain
+langchain-groq
+python-dotenv
+werkzeug
